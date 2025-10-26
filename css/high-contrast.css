@@ -1,0 +1,53 @@
+/* Modo alto contraste */
+body {
+  background: #000;
+  color: #fff;
+}
+
+.card {
+  background: #000;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px #fff, 0 10px 30px rgba(255,255,255,0.1);
+}
+
+.title h1 {
+  color: #fff;
+}
+
+.desc {
+  color: #ccc;
+}
+
+.btn {
+  border-width: 3px;
+  border-color: #fff;
+  box-shadow: 0 0 0 1px #fff, 0 8px 18px rgba(255,255,255,0.1);
+}
+
+.btn:focus-visible {
+  outline: 3px solid #ffff00;
+  outline-offset: 2px;
+}
+
+.faceWrap {
+  background: #111;
+  border: 1px solid #fff;
+}
+
+.caption {
+  color: #fff;
+}
+
+.small, .hint {
+  color: #ccc;
+}
+
+.theme-btn {
+  border-color: #fff;
+  color: #fff;
+  background: #000;
+}
+
+.theme-btn:hover {
+  background: #333;
+}
